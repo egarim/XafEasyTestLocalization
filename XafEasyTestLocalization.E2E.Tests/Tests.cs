@@ -165,12 +165,11 @@ public class XafEasyTestLocalizationTests : IDisposable {
             // Customize language settings if needed
             e.LanguageName = "es"; // Set to Spanish for this test
         };
-
         components.XafApplication.SetLanguage("es");
         components.XafApplication.SetFormattingCulture("es");
 
 
-        // Log all modules
+        // Set localization for all modules
         foreach (var module in components.XafApplication.Modules)
         {
 
